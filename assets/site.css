@@ -84,7 +84,7 @@ p + p { margin-top: 16px; }
 .numeros dd { font: 600 44px/1.1 "Plex Sans", sans-serif; color: var(--ink); }
 .numeros dt { margin-top: 6px; line-height: 1.4; }
 
-.cartoes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 40px; }
+.cartoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin-top: 40px; }
 .cartao { display: flex; flex-direction: column; background: var(--branco); border: 1px solid var(--linha); border-radius: 6px; padding: 28px; color: var(--texto); text-decoration: none; }
 .cartao:hover { border-color: var(--verde); }
 .cartao h3 { font-size: 23px; margin: 20px 0 12px; }
